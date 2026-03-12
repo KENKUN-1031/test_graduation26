@@ -1,0 +1,4 @@
+.image-gallery-slide.center.active img {
+    max-width: 600px;
+    height: auto;
+  }
